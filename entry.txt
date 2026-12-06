@@ -1,0 +1,1 @@
+The most expensive code an AI agent writes isn't the code it generates, it's the code nobody on the team understands six months later.
